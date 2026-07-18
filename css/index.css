@@ -1,24 +1,216 @@
-@media (max-width: 700px) {
-    pre > code {
-        width: fit-content;
-    }
+:root {
+  --bg: oklch(0.15 0 0);
+  --text: oklch(0.88 0.005 150);
+  --text-muted: oklch(0.75 0.005 150);
+  --text-dim: oklch(0.55 0.005 150);
+  --divider: oklch(0.28 0 0);
+  --accent: oklch(0.72 0.15 150);
+  --accent-border: oklch(0.72 0.15 150 / .4);
+  --accent-bg: oklch(0.72 0.15 150 / .15);
 }
 
-.btn-flex {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    align-content: space-evenly;
-    column-gap: 10px;
+* {
+  box-sizing: border-box;
 }
 
-.btn-flex > A.button {
-    flex-grow: 1;
-    flex-basis: 20%;
+html, body {
+  margin: 0;
+  padding: 0;
 }
 
-FOOTER {
-    padding: 5px 0px 0px 20px;
-    font-style: italic;
-    margin-bottom: -10px;
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+a:hover {
+  opacity: .8;
+}
+
+.page {
+  width: 100%;
+  max-width: 640px;
+}
+
+.card {
+  padding: clamp(40px, 8vw, 72px) clamp(20px, 6vw, 40px) 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(28px, 5vw, 36px);
+}
+
+/* Header
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+.header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.headshot {
+  width: 88px;
+  height: 88px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.name {
+  font-size: clamp(28px, 6vw, 34px);
+  font-weight: 700;
+  letter-spacing: -.01em;
+  margin: 0;
+}
+
+.tagline {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 6px 0 0;
+  font-style: italic;
+  opacity: .85;
+}
+
+/* Links
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12.5px;
+  letter-spacing: .02em;
+}
+
+.link-pill {
+  text-decoration: none;
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  padding: 5px 10px 5px 8px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.link-badge {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  line-height: 1;
+}
+
+/* Sections
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+.section {
+  border-top: 1px solid var(--divider);
+  padding-top: 28px;
+  padding-bottom: 0px;
+}
+
+.section-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 12px;
+}
+
+/* Work
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+.work-title {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.work-org {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+.work-org a {
+  text-decoration: none;
+}
+
+.work-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 12px 0 0;
+}
+
+/* Fun
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+.fun-list {
+  font-size: 14.5px;
+  line-height: 2;
+  color: oklch(0.82 0.005 150);
+  margin: 0;
+}
+
+/* Resume
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+.resume-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.resume-row {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 16px;
+}
+
+.resume-year {
+  font-size: 13px;
+  color: var(--accent);
+}
+
+.resume-text {
+  font-size: 13.5px;
+}
+
+.resume-org {
+  color: var(--text-dim);
+}
+
+.resume-joke {
+  font-size: 12.5px;
+  color: var(--text-dim);
+}
+
+.resume-joke code {
+  font-family: inherit;
+}
+
+/* Footer
+–––––––––––––––––––––––––––––––––––––––––––––––––– */
+footer {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: oklch(0.42 0.005 150);
+  padding: 20px clamp(20px, 6vw, 40px) clamp(32px, 6vw, 48px);
+  border-top: 1px solid var(--divider);
+  margin-top: 0;
+}
+
+footer p {
+  margin: 0;
 }

@@ -9,19 +9,17 @@
   <meta name="description" content="Moti Granovsky - Personal website and CV" />
   <meta name="author" content="Moti Granovsky" />
   <meta name="keywords" content="moti, granovsky, moti.granovsky, motig, motigra, cv, resume, devrel, developer, devx, sisense" />
-  <meta name="google-site-verification" content="D3WjgXBUGNZyyqDcLOS-gP4tXAqkVP5xz-Dnp0orEDs" />  
+  <meta name="google-site-verification" content="D3WjgXBUGNZyyqDcLOS-gP4tXAqkVP5xz-Dnp0orEDs" />
   <!-- Mobile Specific Metas
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- FONT
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <link href="https://fonts.googleapis.com/css?family=Raleway:400,300,600" rel="stylesheet" type="text/css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <!-- CSS
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
-  <link rel="stylesheet" href="css/normalize.css">
-  <link rel="stylesheet" href="css/skeleton.css">
   <link rel="stylesheet" href="css/index.css">
-  <link rel="stylesheet" href="css/timeline.css">
   <link rel="stylesheet" href="css/icomoon.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/brands.min.css" integrity="sha512-G/T7HQJXSeNV7mKMXeJKlYNJ0jrs8RsWzYG7rVACye+qrcUhEAYKYzaa+VFy6eFzM2+/JT1Q+eqBbZFSHmJQew==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -30,177 +28,111 @@
   <link rel="icon" type="image/png" href="images/favicon.png">
 </head>
 <body>
-  <div class="container">
-    <div class="row">
-      <div class="column" style="margin-top: 25px">
-        <div class="row">
-          <div class="u-pull-left">
-            <img src="./images/pic.png" />
-          </div>
-          <div class="column two-thirds" style="padding-top:40px">
-            <h3>Moti Granovsky</h3>
-            <p>Born 1988. Lives in Israel. Does stuff.</p>
-          </div>
+  <div class="page">
+    <div class="card">
+
+      <div class="header">
+        <img class="headshot" src="./images/pic.png" />
+        <div>
+          <h1 class="name">Moti Granovsky</h1>
+          <p class="tagline">Born 1988. Lives in Israel. Does stuff.</p>
         </div>
-        <p class="btn-flex" style="margin-top:10px">
-          <a class="button" href="https://www.instagram.com/motig88/" target="_blank">
-            <i class="fa-brands fa-instagram"></i>
-            <span>Instagram</span>
-          </a>
-          <a class="button" href="https://www.facebook.com/motig" target="_blank">
-            <i class="fa-brands fa-facebook"></i>
-            <span>Facebook</span>
-          </a>
-          <a class="button" href="https://www.youtube.com/channel/UCVVYJfuek1gG_tLxIZ-NZ2w" target="_blank">
-            <i class="fa-brands fa-youtube"></i>
-            <span>YouTube</span>
-          </a>
-          <a class="button" href="https://www.linkedin.com/in/motig/" target="_blank">
-            <i class="fa-brands fa-linkedin"></i>
-            <span>Linkedin</span>
-          </a>
-          <a class="button" href="https://github.com/motigra" target="_blank">
-            <i class="fa-brands fa-github"></i>
-            <span>Github</span>
-          </a>
-          <a class="button" href="https://stackexchange.com/users/2731389/motig88" target="_blank">
-            <i class="fa-brands fa-stack-exchange"></i>
-            <span>StackExchange</span>
-          </a>
-          <a class="button" href="https://www.printables.com/social/541615-motig" target="_blank">
-            <i class="icon-printables"></i>
-            <span>Printables</span>
-          </a>
-          <a class="button" href="https://www.google.com/maps/contrib/117334534460376341294" target="_blank">
-            <i class="fa-solid fa-location-dot"></i>
-            <span>Google Maps</span>
-          </a>
-        </p>
       </div>
-    </div>
-    <div class="row">
-      <div class="column">
-        <h5>Work</h5>
-        <p>VP, Head of Product @ <a href="https://www.sisense.com/" target="_blank">Sisense</a></p>
-        <p>I lead a team of product managers building an awesome analytics platform for developers.</p>
+
+      <div class="links">
+        <a class="link-pill" href="https://www.instagram.com/motig88/" target="_blank">
+          <span class="link-badge"><i class="fa-brands fa-instagram"></i></span>
+          <span>Instagram</span>
+        </a>
+        <a class="link-pill" href="https://www.facebook.com/motig" target="_blank">
+          <span class="link-badge"><i class="fa-brands fa-facebook"></i></span>
+          <span>Facebook</span>
+        </a>
+        <a class="link-pill" href="https://www.youtube.com/channel/UCVVYJfuek1gG_tLxIZ-NZ2w" target="_blank">
+          <span class="link-badge"><i class="fa-brands fa-youtube"></i></span>
+          <span>YouTube</span>
+        </a>
+        <a class="link-pill" href="https://www.linkedin.com/in/motig/" target="_blank">
+          <span class="link-badge"><i class="fa-brands fa-linkedin"></i></span>
+          <span>Linkedin</span>
+        </a>
+        <a class="link-pill" href="https://github.com/motigra" target="_blank">
+          <span class="link-badge"><i class="fa-brands fa-github"></i></span>
+          <span>Github</span>
+        </a>
+        <a class="link-pill" href="https://stackexchange.com/users/2731389/motig88" target="_blank">
+          <span class="link-badge"><i class="fa-brands fa-stack-exchange"></i></span>
+          <span>StackExchange</span>
+        </a>
+        <a class="link-pill" href="https://www.printables.com/social/541615-motig" target="_blank">
+          <span class="link-badge"><i class="icon-printables"></i></span>
+          <span>Printables</span>
+        </a>
+        <a class="link-pill" href="https://www.google.com/maps/contrib/117334534460376341294" target="_blank">
+          <span class="link-badge"><i class="fa-solid fa-location-dot"></i></span>
+          <span>Google Maps</span>
+        </a>
       </div>
-    </div>
-    <div class="row">
-      <div class="column">
-        <h5>Fun</h5>
-        <ul>
-          <li>Snowboarding</li>
-          <li>Woodworking + 3D Printing</li>
-          <li>Photography + Videography</li>
-          <li>Travel</li>
-          <li>Cars</li>
-          <li>Cats</li>
-        </ul>
+
+      <div class="section">
+        <div class="section-label">// Work</div>
+        <div class="work-title">VP, Head of Product</div>
+        <div class="work-org"><a href="https://www.sisense.com/" target="_blank">@ Sisense</a></div>
+        <p class="work-desc">Leading Product at Sisense, <br/>The embeddable analytics &amp; AI platform for developers and builders.</p>
       </div>
-    </div>
-    <div class="row">
-      <div class="column">
-        <h5>Resume</h5>
-        <div class="tl-container">
-           <div class="tl-item">
-            <div class="tl-header">
-              2026
-            </div>
-            <div class="tl-text">
-              VP, Product<br/>
-              @ Sisense
-            </div>
-            <b>&nbsp;</b>
+
+      <div class="section">
+        <div class="section-label">// Fun</div>
+        <p class="fun-list">Snowboarding &middot; Woodworking &middot; 3D Printing &middot; Photography &middot; Travel &middot; Cars &middot; Cats</p>
+      </div>
+
+      <div class="section">
+        <div class="section-label">// Resume</div>
+        <div class="resume-grid">
+          <div class="resume-row">
+            <span class="resume-year">2026</span>
+            <span class="resume-text">VP, Product <span class="resume-org">@ Sisense</span></span>
           </div>
-          <div class="tl-item">
-            <div class="tl-header">
-              2022
-            </div>
-            <div class="tl-text">
-              Product Director<br/>
-              @ Sisense
-            </div>
-            <b>&nbsp;</b>
+          <div class="resume-row">
+            <span class="resume-year">2022</span>
+            <span class="resume-text">Product Director <span class="resume-org">@ Sisense</span></span>
           </div>
-          <div class="tl-item">
-            <div class="tl-header">
-              2021
-            </div>
-            <div class="tl-text">
-              Sr. Product Manager, Developer Platform<br/>
-              @ Sisense
-            </div>
-            <b>&nbsp;</b>
+          <div class="resume-row">
+            <span class="resume-year">2021</span>
+            <span class="resume-text">Sr. Product Manager, Developer Platform <span class="resume-org">@ Sisense</span></span>
           </div>
-          <div class="tl-item">
-            <div class="tl-header">
-              2017
-            </div>
-            <div class="tl-text">
-              Head of Developer Relations<br/>
-              Chief API Architect<br/>
-              @ Sisense
-            </div>
-            <b>&nbsp;</b>
+          <div class="resume-row">
+            <span class="resume-year">2017</span>
+            <span class="resume-text">Head of Developer Relations, Chief API Architect <span class="resume-org">@ Sisense</span></span>
           </div>
-          <div class="tl-item">
-            <div class="tl-header">
-              2015
-            </div>
-            <div class="tl-text">
-              Professional Services Group Lead<br/>
-              @ Sisense
-            </div>
-            <b>&nbsp;</b>
+          <div class="resume-row">
+            <span class="resume-year">2015</span>
+            <span class="resume-text">Professional Services Group Lead <span class="resume-org">@ Sisense</span></span>
           </div>
-          <div class="tl-item">
-            <div class="tl-header">
-              2013
-            </div>
-            <div class="tl-text">
-              Full-stack Team Lead<br/>
-              Offshore Site Lead<br/>
-              @ Sisense
-            </div>
-            <b>&nbsp;</b>
+          <div class="resume-row">
+            <span class="resume-year">2013</span>
+            <span class="resume-text">Full-stack Team Lead, Offshore Site Lead <span class="resume-org">@ Sisense</span></span>
           </div>
-          <div class="tl-item">
-            <div class="tl-header">
-              2010
-            </div>
-            <div class="tl-text">
-              Project Lead<br/>
-              Software Team Lead<br/>
-              @ IDF 
-            </div>
-            <b>&nbsp;</b>
+          <div class="resume-row">
+            <span class="resume-year">2010</span>
+            <span class="resume-text">Project Lead, Software Team Lead <span class="resume-org">@ IDF</span></span>
           </div>
-          <div class="tl-item">
-            <div class="tl-header">
-              2007
-            </div>
-            <div class="tl-text">
-              Sr. Software Engineer<br/>
-              @ IDF 
-            </div>
-            <b>&nbsp;</b>
+          <div class="resume-row">
+            <span class="resume-year">2007</span>
+            <span class="resume-text">Sr. Software Engineer <span class="resume-org">@ IDF</span></span>
           </div>
-          <div class="tl-item">
-            <div class="tl-header">
-              1988
-            </div>
-            <div class="tl-text">
-              <code>console.log("hello world!");</code>
-            </div>
-            <b>&nbsp;</b>
+          <div class="resume-row">
+            <span class="resume-year">1988</span>
+            <span class="resume-text resume-joke"><code>console.log("hello world!");</code></span>
           </div>
         </div>
       </div>
+
     </div>
+    <footer>
+      <p>&copy; 2026 Moti Granovsky. All rights reserved.</p>
+    </footer>
   </div>
-  <footer>
-    <p>&copy; 2023 Moti Granovsky. All rights reserved.</p>
-  </footer>
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-145140816-1"></script>
 <script>
